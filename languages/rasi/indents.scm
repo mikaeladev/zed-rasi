@@ -1,3 +1,3 @@
-(array ")" @end) @indent
-(array "]" @end) @indent
-(object "}" @end) @indent
+(_ "(" ")" @end) @indent
+(_ "[" "]" @end) @indent
+(_ "{" "}" @end) @indent

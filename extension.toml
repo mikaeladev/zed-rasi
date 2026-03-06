@@ -1,6 +1,6 @@
 id = "rasi"
 name = "RASI"
-version = "0.1.0"
+version = "0.1.1"
 schema_version = 1
 description = "Syntax highlighting for RASI files"
 repository = "https://github.com/mikaeladev/zed-rasi"
